@@ -6,6 +6,7 @@ export default function TabLayout() {
     <Tabs
       screenOptions={{
         tabBarActiveTintColor: '#ffd33d',
+        tabBarInactiveTintColor: '#fff',
         headerStyle: {
           backgroundColor: '#25292e',
         },
@@ -34,7 +35,15 @@ export default function TabLayout() {
           ),
         }}
       />
+      <Tabs.Screen
+        name="time"
+        options={{
+          title: 'Time',
+          tabBarIcon: ({ color, focused }) => (
+            <Ionicons name={focused ? 'time' : 'time-outline'} color={color as string} size={24} />
+          ),
+        }}
+      />
     </Tabs>
   );
 }
-
